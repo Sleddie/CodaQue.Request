@@ -10,7 +10,8 @@ Provides:
 
 - .NET Standard 2.1;
 - .NET Core 3.0;
-- .NET 5.0.
+- .NET 5.0;
+- .NET 10.0.
 
 ### Dependencies
 
