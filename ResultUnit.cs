@@ -118,9 +118,11 @@ namespace CodaQue.Request
         protected void OnResultChanged() => ResultChanged?.Invoke(Result);
     }
 
-#if !NET5_0_OR_GREATER
     /// <summary>Represents a unit of operation that receives a result of a specific value (struct) type.</summary>
     /// <typeparam name="TResult">The type of the result.</typeparam>
+#if NET5_0_OR_GREATER
+    [Obsolete("Use " + nameof(ResultUnit<TResult>) + ". The type is needed for .NET below than 5.0.")]
+#endif
     public class ResultValueUnit<TResult> : OperationUnit
         where TResult : struct
     {
@@ -143,5 +145,4 @@ namespace CodaQue.Request
         /// <summary>Raises the <see cref="ResultChanged"/> event.</summary>
         protected void OnResultChanged() => ResultChanged?.Invoke(Result);
     }
-#endif
 }
