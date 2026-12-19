@@ -39,7 +39,7 @@ namespace CodaQue.Request
         /// <summary>Implicitly converts a string to a <see cref="QueryInfo"/> instance.</summary>
         /// <param name="queryText">The query text.</param>
         /// <returns>The <see cref="QueryInfo"/> instance.</returns>
-        public static implicit operator QueryInfo(string queryText) =>
+        public static explicit operator QueryInfo(string queryText) =>
             new QueryInfo(queryText);
     }
 }
